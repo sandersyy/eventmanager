@@ -1,0 +1,1 @@
+an event management app to crete ,search , subscribe event, registration and login include ,  give feedback to visted event
